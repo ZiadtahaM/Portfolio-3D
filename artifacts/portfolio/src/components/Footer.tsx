@@ -18,7 +18,7 @@ export default function Footer() {
             </span>
             <div className="w-px h-4 bg-white/10" />
             <span className="text-xs font-mono text-slate-400">
-              Ziad Taha &bull; Full-Stack Software Engineer &bull; Alexandria, Egypt
+              Ziad Taha &bull; Full-Stack Software Engineer
             </span>
           </motion.div>
 

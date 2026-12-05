@@ -2,7 +2,7 @@
 
 An interactive 3D WebGL developer portfolio built with Three.js, React Three Fiber, TypeScript, and an Express API server.
 
-**Live demo:** https://ziadtaha.pages.dev
+**Live demo:** https://ziadtaham.github.io/Portfolio-3D/
 
 ![Hero](docs/images/hero.jpg)
 

@@ -106,7 +106,7 @@ export default function Hero() {
               Explore Projects
             </button>
             <a
-              href="https://ziadtaha.pages.dev"
+              href="https://ziadtaham.github.io/ziad-taha-portfolio/projects.html"
               target="_blank"
               rel="noopener noreferrer"
               className="magnetic-btn inline-flex items-center justify-center px-7 py-3.5 rounded-xl text-sm font-semibold"
@@ -115,13 +115,13 @@ export default function Hero() {
               Engineering Dossier
             </a>
             <a
-              href="https://wa.me/201028785511"
+              href="https://github.com/ZiadtahaM"
               target="_blank"
               rel="noopener noreferrer"
               className="magnetic-btn inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm font-semibold text-slate-300"
               style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)" }}
             >
-              WhatsApp (+20 102 878 5511)
+              GitHub
             </a>
           </motion.div>
 

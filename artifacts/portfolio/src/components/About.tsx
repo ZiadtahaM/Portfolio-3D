@@ -133,7 +133,7 @@ export default function About() {
           </motion.h2>
 
           <motion.p variants={itemVariants} className="text-base leading-relaxed" style={{ color: "#cbd5e1" }} data-testid="about-bio">
-            I am Ziad Taha, a full-stack developer based in Alexandria, Egypt: Computer Science undergraduate at the Egyptian E-Learning University (EELU, class of 2026), holder of a DEPI Angular certificate, and a freelance developer on regional platforms.
+            I am Ziad Taha, a full-stack developer working with Angular, NestJS and TypeScript: Computer Science undergraduate at the Egyptian E-Learning University (EELU, class of 2026) and a freelance developer on regional platforms.
           </motion.p>
 
           <motion.p variants={itemVariants} className="text-base leading-relaxed" style={{ color: "#94a3b8" }}>
