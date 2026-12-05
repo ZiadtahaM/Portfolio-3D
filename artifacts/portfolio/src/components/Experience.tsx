@@ -53,7 +53,7 @@ const experiences = [
   {
     id: 4,
     role: "B.Sc. in Computer Science",
-    company: "Egyptian E-Learning University (EELU) Alexandria",
+    company: "Egyptian E-Learning University (EELU)",
     period: "2022 to 2026",
     yearShort: "2022",
     description: "Core academic training in computer science, distributed algorithms, relational database theory, and operating systems.",

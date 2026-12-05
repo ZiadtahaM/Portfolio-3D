@@ -67,7 +67,6 @@ export default function Hero() {
                 <span className="w-1.5 h-1.5 rounded-full" style={{ background: "#2563EB" }} />
                 Available for Engineering Contracts
               </span>
-              <span className="text-xs font-mono text-slate-400">Alexandria, Egypt</span>
             </div>
           </motion.div>
 
