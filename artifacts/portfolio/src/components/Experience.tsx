@@ -36,10 +36,10 @@ const experiences = [
   },
   {
     id: 3,
-    role: "Angular Training Participant",
+    role: "Angular Developer Intern",
     company: "Digital Egypt Pioneers Initiative (DEPI)",
-    period: "2024 to Present",
-    yearShort: "2024",
+    period: "June 2025 to February 2026",
+    yearShort: "2025",
     description: "Completed the Digital Egypt Pioneers Initiative (DEPI) Angular front-end track and earned the DEPI Angular certificate.",
     achievements: [
       "Built Angular interfaces with RxJS state management and SSR rendering",
