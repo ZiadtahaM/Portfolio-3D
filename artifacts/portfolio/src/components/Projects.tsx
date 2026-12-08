@@ -5,6 +5,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
+const ASSET_BASE = import.meta.env.BASE_URL;
+
 const projects = [
   {
     id: "facemark",
@@ -13,7 +15,7 @@ const projects = [
     category: "BACKEND & AI",
     year: "2026",
     link: "https://github.com/ZiadtahaM/FaceMark",
-    image: "/assets/screenshots/facemark-modern-ops.png",
+    image: `${ASSET_BASE}assets/screenshots/facemark-modern-ops.png`,
     descriptionEn: "Challenge: Take attendance by face recognition without one fragile monolith.\nArchitecture: NestJS API with JWT auth and MySQL, calling a separate FastAPI DeepFace service behind a hand-written circuit breaker, with a WAL embedding store.\nStatus: 45 Jest tests passing locally; not yet deployed to a host.",
     descriptionAr: "التحدي: تسجيل الحضور بالتعرف على الوجه دون نظام واحد هش.\nالبنية: واجهة NestJS مع JWT وMySQL، تستدعي خدمة DeepFace منفصلة عبر Circuit Breaker مكتوب يدوياً مع مخزن WAL للبصمات.\nالحالة: 45 اختبار Jest ناجحاً محلياً؛ لم يُنشر بعد على استضافة.",
     tags: ["NestJS", "TypeScript", "MySQL", "DeepFace", "FastAPI"],
@@ -29,7 +31,7 @@ const projects = [
     category: "FULL-STACK & EDUCATION",
     year: "2026",
     link: "https://edu-pro-portal.pages.dev",
-    image: "/assets/screenshots/edu-pro-portal.png",
+    image: `${ASSET_BASE}assets/screenshots/edu-pro-portal.png`,
     descriptionEn: "Challenge: Fragmented academic scheduling and gradebook tracking across institutions.\nArchitecture: Angular 18 enterprise front-end with RxJS state machines, NestJS modular backend, and PostgreSQL with Role-Based Access Control.\nStatus: Live demo frontend on Cloudflare Pages; no performance metrics claimed.",
     descriptionAr: "التحدي: تشتت الجداول الدراسية وسجلات الدرجات في المؤسسات التعليمية.\nالبنية: واجهة Angular 18 مؤسسية مع RxJS ومتحكمات خلفية NestJS وقاعدة بيانات PostgreSQL مع صلاحيات RBAC.\nالحالة: واجهة تجريبية منشورة على Cloudflare Pages؛ بدون ادعاء مؤشرات أداء.",
     tags: ["Angular 18", "NestJS", "PostgreSQL", "RxJS", "Tailwind"],
@@ -45,7 +47,7 @@ const projects = [
     category: "COMMERCE & MULTILINGUAL",
     year: "2026",
     link: "https://geenora-marketplace.pages.dev",
-    image: "/assets/screenshots/geenora-marketplace.png",
+    image: `${ASSET_BASE}assets/screenshots/geenora-marketplace.png`,
     descriptionEn: "Challenge: Severe layout thrashing and slow checkout conversions across Arabic RTL and English catalogs.\nArchitecture: Dual-locale CSS grid system, optimistic cart state management, and edge caching on Cloudflare.\nStatus: Live demo frontend on Cloudflare Pages; no conversion metrics claimed.",
     descriptionAr: "التحدي: عدم استقرار تخطيط الصفحة وتدني معدلات إتمام الشراء بين الكتالوجات العربية والإنجليزية.\nالبنية: نظام شبكة CSS ثنائي الاتجاه، إدارة سلة متفائلة، وتخزين مؤقت على شبكة Cloudflare.\nالحالة: واجهة تجريبية منشورة على Cloudflare Pages؛ بدون ادعاء مؤشرات تحويل.",
     tags: ["React", "TypeScript", "Tailwind CSS", "i18n RTL", "Cloudflare"],
@@ -61,7 +63,7 @@ const projects = [
     category: "HEALTHCARE & CLINICAL",
     year: "2026",
     link: "https://asshifa-ehr-system.pages.dev",
-    image: "/assets/screenshots/asshifa-ehr-system.png",
+    image: `${ASSET_BASE}assets/screenshots/asshifa-ehr-system.png`,
     descriptionEn: "Challenge: Slow multi-tenant medical record retrieval and patient privacy compliance.\nArchitecture: Multi-tenant PostgreSQL schema with Row-Level Security and indexed JSONB medical histories (privacy-conscious design, not a certified compliance claim).\nStatus: Live demo frontend on Cloudflare Pages; no performance metrics claimed.",
     descriptionAr: "التحدي: بطء استرجاع السجلات الطبية متعددة المستأجرين والتوافق مع خصوصية بيانات المرضى.\nالبنية: قاعدة PostgreSQL متعددة المستأجرين مع أمان مستوى الصف (RLS) وفهارس JSONB للسجلات (تصميم يراعي الخصوصية، وليس ادعاء توافق معتمد).\nالحالة: واجهة تجريبية منشورة على Cloudflare Pages؛ بدون ادعاء مؤشرات أداء.",
     tags: ["TypeScript", "PostgreSQL", "RLS", "Next.js", "Docker"],
@@ -77,7 +79,7 @@ const projects = [
     category: "COMMERCIAL CRM & BILLING",
     year: "2026",
     link: "https://flowdesk-egypt.pages.dev",
-    image: "/assets/screenshots/flowdesk-egypt.png",
+    image: `${ASSET_BASE}assets/screenshots/flowdesk-egypt.png`,
     descriptionEn: "Challenge: Manual desk booking conflicts and invoice reconciliation errors in shared spaces.\nArchitecture: Centralized booking engine with real-time room calendars, automated PDF receipt generation, and Payoneer/Egyptian bank clearing.\nStatus: Live demo frontend on Cloudflare Pages; no usage metrics claimed.",
     descriptionAr: "التحدي: تعارض حجوزات المكاتب اليدوية وأخطاء تسوية الفواتير في مساحات العمل المشتركة.\nالبنية: محرك حجوزات مركزي مع تقويم فوري وتوليد تلقائي لإيصالات PDF مع تسوية مصرفية.\nالحالة: واجهة تجريبية منشورة على Cloudflare Pages؛ بدون ادعاء مؤشرات استخدام.",
     tags: ["React", "Node.js", "Express", "PostgreSQL", "Tailwind"],
@@ -93,7 +95,7 @@ const projects = [
     category: "GRAPHICS & INTERACTIVE 3D",
     year: "2026",
     link: "https://solar-system-3d-zt.pages.dev",
-    image: "/assets/screenshots/solar-system-3d-zt.png",
+    image: `${ASSET_BASE}assets/screenshots/solar-system-3d-zt.png`,
     descriptionEn: "Challenge: Browser stuttering and GPU overhead during multi-body orbital simulations.\nArchitecture: Pure Three.js and custom GLSL vertex shaders with geometry instancing and procedural orbital trajectory calculation.\nStatus: Live interactive demo on Cloudflare Pages; try it on your own device.",
     descriptionAr: "التحدي: تقطع المتصفح والضغط العالي على معالج الرسومات أثناء محاكاة المدارات الفلكية المتعددة.\nالبنية: مسار Three.js مع مظللات GLSL مخصصة وحساب مسارات مدارية إجرائية.\nالحالة: عرض تفاعلي منشور على Cloudflare Pages؛ جرّبه على جهازك مباشرة.",
     tags: ["Three.js", "WebGL", "GLSL Shaders", "Physics", "Vite"],
