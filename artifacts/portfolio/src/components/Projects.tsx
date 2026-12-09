@@ -76,7 +76,7 @@ const projects = [
     id: "flowdesk",
     num: "05",
     title: "Flowdesk Egypt: Coworking CRM",
-    category: "COMMERCIAL CRM & BILLING",
+    category: "CRM & BILLING",
     year: "2026",
     link: "https://flowdesk-egypt.pages.dev",
     image: `${ASSET_BASE}assets/screenshots/flowdesk-egypt.png`,

@@ -65,7 +65,7 @@ export default function Hero() {
             <div className="flex items-center gap-4 flex-wrap">
               <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-mono tracking-widest uppercase" style={{ background: "rgba(37,99,235,0.1)", border: "1px solid rgba(37,99,235,0.25)", color: "#93c5fd" }}>
                 <span className="w-1.5 h-1.5 rounded-full" style={{ background: "#2563EB" }} />
-                Available for Engineering Contracts
+                Open to full-stack roles
               </span>
             </div>
           </motion.div>
@@ -90,7 +90,7 @@ export default function Hero() {
             variants={{ hidden: { opacity: 0, y: 16 }, visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease } } }}
             className="text-base leading-relaxed max-w-md text-slate-300"
           >
-            Building web applications and APIs with Angular, NestJS and TypeScript. About two years with Angular and about one with NestJS, across storefront, attendance and education projects. DEPI Angular certificate holder.
+            Building web applications and APIs with Angular, NestJS and TypeScript. About two years with Angular and about one with NestJS, across storefront, attendance and education projects. Angular Developer Intern in the Digital Egypt Pioneers Initiative training programme, June to December 2025.
           </motion.p>
 
           <motion.div
@@ -128,7 +128,7 @@ export default function Hero() {
             variants={{ hidden: { opacity: 0 }, visible: { opacity: 1, transition: { duration: 0.7, delay: 0.3 } } }}
             className="flex items-center gap-8 pt-2"
           >
-            {[{ n: "~2y", label: "Angular" }, { n: "~1y", label: "NestJS" }, { n: "45", label: "Jest tests passing" }].map((s) => (
+            {[{ n: "~2y", label: "Angular" }, { n: "~1y", label: "NestJS" }, { n: "45", label: "Jest tests, auth project" }].map((s) => (
               <div key={s.n} className="flex flex-col">
                 <span className="text-3xl font-black gradient-text" style={{ fontFamily: "'Space Grotesk', sans-serif", lineHeight: 1 }}>{s.n}</span>
                 <span className="text-xs font-mono mt-1 text-slate-400">{s.label}</span>

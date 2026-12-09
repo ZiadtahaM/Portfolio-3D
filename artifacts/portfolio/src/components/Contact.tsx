@@ -75,7 +75,7 @@ export default function Contact() {
             Start a <span className="gradient-text">Technical Discussion</span>
           </h2>
           <p className="mt-4 max-w-lg text-sm leading-relaxed" style={{ color: "#94a3b8" }}>
-            Available for full-stack engineering contracts, platform architecture reviews, and cohort mentoring engagements.
+            Available for full-stack engineering work in Angular, NestJS and TypeScript.
           </p>
         </motion.div>
 

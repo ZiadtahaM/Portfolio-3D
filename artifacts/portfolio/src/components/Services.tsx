@@ -4,9 +4,9 @@ import { motion, useInView } from "framer-motion";
 const services = [
   {
     num: "01",
-    title: "Enterprise Angular & Full-Stack Systems",
+    title: "Angular & Full-Stack Systems",
     description:
-      "Enterprise Angular architectures with RxJS state management, server-side rendering, and responsive multi-platform interfaces.",
+      "Angular front-ends with RxJS state management, server-side rendering, and responsive interfaces that work on phone and desktop.",
     tags: ["Angular 18", "RxJS", "TypeScript", "NestJS"],
     icon: (
       <svg viewBox="0 0 40 40" fill="none" style={{ width: 32, height: 32 }}>
@@ -60,8 +60,8 @@ const services = [
     num: "04",
     title: "Freelance Consulting & Technical Training",
     description:
-      "Commercial contract scoping, architecture reviews, DEPI-aligned cohort coaching, and bilingual MENA platform delivery management.",
-    tags: ["Consulting", "Architecture", "DEPI", "Training"],
+      "Fixed-scope help on Angular and NestJS work: scoping a build, reviewing a codebase, and handing it over documented.",
+    tags: ["Consulting", "Code review", "Handover"],
     icon: (
       <svg viewBox="0 0 40 40" fill="none" style={{ width: 32, height: 32 }}>
         <rect x="4" y="14" width="32" height="14" rx="7" stroke="#10B981" strokeWidth="1.5" />

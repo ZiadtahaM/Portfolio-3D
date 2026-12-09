@@ -38,9 +38,9 @@ const experiences = [
     id: 3,
     role: "Angular Developer Intern",
     company: "Digital Egypt Pioneers Initiative (DEPI)",
-    period: "June 2025 to February 2026",
+    period: "June 2025 to December 2025",
     yearShort: "2025",
-    description: "Completed the Digital Egypt Pioneers Initiative (DEPI) Angular front-end track and earned the DEPI Angular certificate.",
+    description: "Angular Developer Intern inside the Digital Egypt Pioneers Initiative training programme. A training programme, not company employment.",
     achievements: [
       "Built Angular interfaces with RxJS state management and SSR rendering",
       "Shipped an Angular 17 SSR storefront on a third-party commerce API",
@@ -48,13 +48,13 @@ const experiences = [
     ],
     accent: "#10B981",
     accentAlt: "#6EE7B7",
-    status: "Fellowship",
+    status: "Training programme",
   },
   {
     id: 4,
-    role: "B.Sc. in Computer Science",
+    role: "Computer Science",
     company: "Egyptian E-Learning University (EELU)",
-    period: "2022 to 2026",
+    period: "",
     yearShort: "2022",
     description: "Core academic training in computer science, distributed algorithms, relational database theory, and operating systems.",
     achievements: [
@@ -64,7 +64,7 @@ const experiences = [
     ],
     accent: "#3B82F6",
     accentAlt: "#93C5FD",
-    status: "Class of 2026",
+    status: null,
   },
 ];
 
