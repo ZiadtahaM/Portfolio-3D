@@ -128,7 +128,7 @@ export default function Hero() {
             variants={{ hidden: { opacity: 0 }, visible: { opacity: 1, transition: { duration: 0.7, delay: 0.3 } } }}
             className="flex items-center gap-8 pt-2"
           >
-            {[{ n: "~2y", label: "Angular" }, { n: "~1y", label: "NestJS" }, { n: "45", label: "Jest tests, auth project" }].map((s) => (
+            {[{ n: "~2y", label: "Angular" }, { n: "~1y", label: "NestJS" }, { n: "5", label: "Live demos" }].map((s) => (
               <div key={s.n} className="flex flex-col">
                 <span className="text-3xl font-black gradient-text" style={{ fontFamily: "'Space Grotesk', sans-serif", lineHeight: 1 }}>{s.n}</span>
                 <span className="text-xs font-mono mt-1 text-slate-400">{s.label}</span>

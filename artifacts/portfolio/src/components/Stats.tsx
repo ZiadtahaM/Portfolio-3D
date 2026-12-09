@@ -5,7 +5,6 @@ const stats = [
   { value: 2, suffix: "", label: "Years with Angular (approx.)", color: "#2563EB" },
   { value: 1, suffix: "", label: "Year with NestJS (approx.)", color: "#06B6D4" },
   { value: 5, suffix: "", label: "Live demos", color: "#10B981" },
-  { value: 45, suffix: "", label: "Jest tests in the auth project", color: "#3B82F6" },
 ];
 
 function Counter({ value, suffix, color, trigger }: { value: number; suffix: string; color: string; trigger: boolean }) {
@@ -45,7 +44,7 @@ export default function Stats() {
     <section ref={ref} className="py-20 px-6">
       <div className="max-w-7xl mx-auto">
         <div
-          className="grid grid-cols-2 lg:grid-cols-4 gap-0"
+          className="grid grid-cols-2 lg:grid-cols-3 gap-0"
           style={{ border: "1px solid rgba(255,255,255,0.05)", borderRadius: 20, overflow: "hidden" }}
         >
           {stats.map((s, i) => (
