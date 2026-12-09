@@ -15,7 +15,6 @@ const projects = [
     category: "BACKEND & AI",
     year: "2026",
     link: "https://github.com/ZiadtahaM/FaceMark",
-    image: `${ASSET_BASE}assets/screenshots/facemark-modern-ops.png`,
     descriptionEn: "Challenge: Take attendance by face recognition without one fragile service.\nBuild: Front-end preview of the attendance flow, built in TypeScript.\nStatus: UI preview only. No working backend and nothing deployed yet.",
     descriptionAr: "التحدي: تسجيل الحضور بالتعرف على الوجه دون خدمة واحدة هشة.\nالبناء: معاينة للواجهة الأمامية لمسار تسجيل الحضور، مبنية بـ TypeScript.\nالحالة: معاينة واجهة فقط، بدون خدمة خلفية تعمل ولم تُنشر بعد.",
     tags: ["TypeScript", "UI preview"],
@@ -199,7 +198,7 @@ function HCard({ p, index }: { p: typeof projects[0]; index: number }) {
           className="flex items-center gap-2 text-xs font-mono tracking-wider uppercase"
           style={{ color: p.accentAlt, opacity: hov ? 1 : 0.4, transform: hov ? "translateX(0)" : "translateX(-6px)", transition: "all 0.3s ease", pointerEvents: "auto" }}
         >
-          View Live Project
+          View Project
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
             <path d="M2 7h10M7 2l5 5-5 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
