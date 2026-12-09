@@ -129,11 +129,11 @@ export default function About() {
           </motion.div>
 
           <motion.h2 variants={itemVariants} className="text-4xl md:text-5xl font-bold leading-tight tracking-tight" style={{ fontFamily: "'Space Grotesk', sans-serif" }} data-testid="about-heading">
-            Practical <span className="gradient-text">Engineering</span>, Real Delivery
+            Practical <span className="gradient-text">Engineering</span>, Checkable Work
           </motion.h2>
 
           <motion.p variants={itemVariants} className="text-base leading-relaxed" style={{ color: "#cbd5e1" }} data-testid="about-bio">
-            I am Ziad Taha, a full-stack developer working with Angular, NestJS and TypeScript: Computer Science undergraduate at the Egyptian E-Learning University (EELU, class of 2026) and a freelance developer on regional platforms.
+            I am Ziad Taha, a full-stack developer working with Angular, NestJS and TypeScript. Computer Science, Egyptian E-Learning University (EELU). I take freelance work through regional platforms.
           </motion.p>
 
           <motion.p variants={itemVariants} className="text-base leading-relaxed" style={{ color: "#94a3b8" }}>

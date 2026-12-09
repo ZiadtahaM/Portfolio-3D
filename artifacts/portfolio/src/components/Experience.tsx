@@ -6,8 +6,8 @@ const experiences = [
     id: 1,
     role: "Freelance Full-Stack Developer",
     company: "Mostaqel, Khamsat & Nafizly Platforms",
-    period: "2023 to Present",
-    yearShort: "2023",
+    period: "2024 to Present",
+    yearShort: "2024",
     description: "Building storefronts, dashboards and booking tooling for freelance clients on regional platforms.",
     achievements: [
       "Delivered freelance work across storefront, education and coworking projects",
