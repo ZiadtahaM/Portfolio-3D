@@ -42,7 +42,7 @@ export default function Footer() {
             </a>
             <span>&bull;</span>
             <a
-              href="https://linkedin.com/in/ziad-taha-271216285"
+              href="https://linkedin.com/in/ziad-taha-dev"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-blue-400 transition-colors"
